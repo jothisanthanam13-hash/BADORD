@@ -1,0 +1,8 @@
+{
+  "name": "BADORD",
+  "description": "Minimalist offline-only badminton training and mistake tracker with an interactive court map, Focus 3 audio cues, clean-session mastery tracking, and streak log.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
